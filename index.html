@@ -14,22 +14,24 @@
   <meta property="og:description"
     content="AI/ML Engineer specializing in LLM alignment, RAG systems, and production-grade ML pipelines." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://portfolioo-phi-olive.vercel.app" />
-  <meta property="og:image" content="https://portfolioo-phi-olive.vercel.app/og-image.jpg" />
+  <meta property="og:url" content="https://portfolioo-phi-olive.vercel.app/" />
+  <meta property="og:image" content="https://portfolioo-phi-olive.vercel.app/assets/my_image.jpeg" />
 
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Pradhumay Gaur — AI/ML Engineer" />
   <meta name="twitter:description"
     content="AI/ML Engineer specializing in LLM alignment, RAG systems, and production-grade ML pipelines." />
-  <meta name="twitter:image" content="https://portfolioo-phi-olive.vercel.app/og-image.jpg" />
+  <meta name="twitter:image" content="https://portfolioo-phi-olive.vercel.app/assets/my_image.jpeg" />
 
   <link rel="canonical" href="https://portfolioo-phi-olive.vercel.app/" />
 
   <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet" />
 
   <!-- AEO & SEO Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -38,7 +40,7 @@
     "@type": "Person",
     "name": "Pradhumay Gaur",
     "jobTitle": "AI/ML Engineer",
-    "url": "https://pradhumay.dev",
+    "url": "https://portfolioo-phi-olive.vercel.app/",
     "sameAs": [
       "https://github.com/Greekkgod",
       "https://linkedin.com/in/pradhumay-gaur"
@@ -62,33 +64,37 @@
 
   <link rel="icon" href="assets/avatar.png" type="image/png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet" />
-
   <!-- External Assets -->
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
 
 <body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
   <!-- HEADER -->
   <header>
     <nav aria-label="Main navigation">
       <a href="#hero" class="nav-logo">Pradhumay Gaur</a>
-      <ul class="nav-links">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <ul id="primary-nav" class="nav-links">
         <li><a href="#hero" class="active">Home</a></li>
         <li><a href="#projects">Works</a></li>
-        <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=gaurpradhumay@gmail.com" target="_blank"
-            rel="noopener" class="nav-email">gaurpradhumay@gmail.com</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="mailto:gaurpradhumay@gmail.com" class="nav-email">gaurpradhumay@gmail.com</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- HERO -->
     <section id="hero">
       <div class="hero-left">
@@ -116,7 +122,7 @@
           <span>Can follow me on</span>
           <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" aria-label="GitHub">
             <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path
                 d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
               </path>
@@ -124,7 +130,7 @@
           </a>
           <a href="https://linkedin.com/in/pradhumay-gaur" target="_blank" rel="noopener" aria-label="LinkedIn">
             <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
               <rect x="2" y="9" width="4" height="12"></rect>
               <circle cx="4" cy="4" r="2"></circle>
@@ -133,7 +139,7 @@
         </div>
         <div class="keep-scroll fade-in">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="12" y1="5" x2="12" y2="19"></line>
             <polyline points="19 12 12 19 5 12"></polyline>
           </svg>
@@ -142,7 +148,8 @@
       </div>
 
       <div class="hero-right fade-in">
-        <img src="assets/my_image.jpeg" alt="Pradhumay Gaur" class="hero-profile-img" />
+        <img src="assets/my_image.jpeg" alt="Pradhumay Gaur" class="hero-profile-img" width="896" height="1195"
+          fetchpriority="high" />
       </div>
     </section>
 
@@ -184,13 +191,13 @@
           <!-- RAG Pipeline -->
           <div class="project-card fade-in">
             <div class="project-header">
-              <span class="project-title">RAG Evaluation CI/CD</span>
+              <h3 class="project-title">RAG Evaluation CI/CD</h3>
               <div class="project-links">
                 <a href="https://llm-eval-cicd-5yaj8qptpfqzekbuc65jdq.streamlit.app/" target="_blank" rel="noopener" class="project-link live">Live Site</a>
                 <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" class="project-link">GitHub</a>
               </div>
             </div>
-            <img src="assets/rag.png" alt="RAG Evaluation Dashboard" class="project-image"
+            <img src="assets/rag.png" alt="RAG Evaluation Dashboard" class="project-image" width="1606" height="902"
               loading="lazy" />
             <p class="project-desc">
               Production-grade RAG evaluation system using LLM-as-a-Judge scoring. CI/CD gates automatically block PR
@@ -213,13 +220,14 @@
           <!-- GateFlow -->
           <div class="project-card fade-in">
             <div class="project-header">
-              <span class="project-title">COER GateFlow</span>
+              <h3 class="project-title">COER GateFlow</h3>
               <div class="project-links">
                 <a href="https://coergateflow.cloud/accounts/login/" target="_blank" rel="noopener" class="project-link live">Live Site</a>
                 <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" class="project-link">GitHub</a>
               </div>
             </div>
-            <img src="assets/gateflow.png" alt="COER GateFlow Dashboard" class="project-image" loading="lazy" />
+            <img src="assets/gateflow.png" alt="COER GateFlow Dashboard" class="project-image" width="1919" height="907"
+              loading="lazy" />
             <p class="project-desc">
               Campus-wide access control system built and deployed at scale. Handles 2,000+ daily interactions with
               encrypted QR-code verification.
@@ -242,14 +250,15 @@
           <!-- PaperFlowAI -->
           <div class="project-card fade-in">
             <div class="project-header">
-              <span class="project-title">PaperFlowAI</span>
+              <h3 class="project-title">PaperFlowAI</h3>
               <div class="project-links">
                 <a href="https://paperflowai.in/login" target="_blank" rel="noopener" class="project-link live">Live
                   Site</a>
                 <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" class="project-link">GitHub</a>
               </div>
             </div>
-            <img src="assets/paperflow.png" alt="PaperFlowAI Interface" class="project-image" loading="lazy" />
+            <img src="assets/paperflow.png" alt="PaperFlowAI Interface" class="project-image" width="1919" height="905"
+              loading="lazy" />
             <p class="project-desc">
               Automated exam paper generation system producing 500+ unique papers with role-based access control and
               support for high-concurrency faculty requests.
@@ -272,14 +281,14 @@
           <!-- Stock Prediction -->
           <div class="project-card fade-in">
             <div class="project-header">
-              <span class="project-title">Market Prediction System</span>
+              <h3 class="project-title">Market Prediction System</h3>
               <div class="project-links">
                 <a href="https://blueprint-8o6q.onrender.com" target="_blank" rel="noopener" class="project-link live">Live Site</a>
                 <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" class="project-link">GitHub</a>
               </div>
             </div>
-            <img src="assets/Stock Market Predictor.png" alt="Stock Prediction Chart" class="project-image"
-              loading="lazy" />
+            <img src="assets/Stock Market Predictor.png" alt="Stock Prediction Chart" class="project-image" width="1901"
+              height="906" loading="lazy" />
             <p class="project-desc">
               Paid freelance engagement — Indian market stock prediction using LSTM neural networks and technical
               indicators. Delivered on time.
@@ -302,14 +311,14 @@
           <!-- Aghorify -->
           <div class="project-card fade-in">
             <div class="project-header">
-              <span class="project-title">Aghorify</span>
+              <h3 class="project-title">Aghorify</h3>
               <div class="project-links">
                 <a href="https://aghorify.in" target="_blank" rel="noopener" class="project-link live">Live Site</a>
                 <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" class="project-link">GitHub</a>
               </div>
             </div>
             <img src="assets/aghorify_ui_fixed_1781673780536.png" alt="Aghorify Interface" class="project-image"
-              loading="lazy" />
+              width="1024" height="1024" loading="lazy" />
             <p class="project-desc">
               Modern, responsive, SEO-friendly e-commerce platform with conversion-focused design.
             </p>
@@ -328,12 +337,13 @@
           <!-- RasoiFlow -->
           <div class="project-card fade-in">
             <div class="project-header">
-              <span class="project-title">RasoiFlow</span>
+              <h3 class="project-title">RasoiFlow</h3>
               <div class="project-links">
                 <a href="https://github.com/Greekkgod" target="_blank" rel="noopener" class="project-link">GitHub</a>
               </div>
             </div>
-            <img src="assets/rasoiflow.png" alt="RasoiFlow Interface" class="project-image" loading="lazy" />
+            <img src="assets/rasoiflow.png" alt="RasoiFlow Interface" class="project-image" width="1902" height="901"
+              loading="lazy" />
             <p class="project-desc">
               Complete restaurant POS and management platform currently used by 6 restaurants. Planning SaaS-scale
               expansion with multi-branch support.
@@ -368,7 +378,7 @@
             </div>
             <div>
               <div class="exp-company">HyperBloom</div>
-              <div class="exp-role">Founder</div>
+              <h3 class="exp-role">Founder</h3>
               <ul class="exp-bullets">
                 <li>Founded HyperBloom, providing digital solutions to educational institutions including custom web
                   platforms, management systems, and AI-powered tools.</li>
@@ -388,7 +398,7 @@
             </div>
             <div>
               <div class="exp-company">Self-Employed</div>
-              <div class="exp-role">Freelance Full Stack Developer</div>
+              <h3 class="exp-role">Freelance Full Stack Developer</h3>
               <ul class="exp-bullets">
                 <li>Designed and developed modern e-commerce, restaurant, jewelry, perfume store, and portfolio
                   websites.</li>
@@ -407,7 +417,7 @@
             </div>
             <div>
               <div class="exp-company">Ethara AI</div>
-              <div class="exp-role">Machine Learning Intern</div>
+              <h3 class="exp-role">Machine Learning Intern</h3>
               <ul class="exp-bullets">
                 <li>Built Python-based data processing pipelines using Pandas and NumPy for analysis of 50,000+ records.
                 </li>
@@ -427,7 +437,7 @@
             </div>
             <div>
               <div class="exp-company">Freelancer.in</div>
-              <div class="exp-role">AI/ML Developer (Contract)</div>
+              <h3 class="exp-role">AI/ML Developer (Contract)</h3>
               <ul class="exp-bullets">
                 <li>Delivered an Indian market stock prediction system using LSTM neural networks and technical
                   indicators (RSI, MACD) within client budget and timeline; received 5.0/5.0 client rating.</li>
@@ -532,8 +542,7 @@
           </div>
           <div class="detail-row">
             <span class="detail-key">Email</span>
-            <span class="detail-val"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=gaurpradhumay@gmail.com"
-                target="_blank" rel="noopener">gaurpradhumay@gmail.com</a></span>
+            <span class="detail-val"><a href="mailto:gaurpradhumay@gmail.com">gaurpradhumay@gmail.com</a></span>
           </div>
           <div class="detail-row">
             <span class="detail-key">GitHub</span>
@@ -558,8 +567,7 @@
           <p>Whether you have a project idea, or are looking to hire a passionate AI engineer, my inbox is always open.
           </p>
           <div class="contact-links">
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gaurpradhumay@gmail.com" target="_blank"
-              rel="noopener" class="btn-primary">Send Email</a>
+            <a href="mailto:gaurpradhumay@gmail.com" class="btn-primary">Send Email</a>
             <a href="https://linkedin.com/in/pradhumay-gaur" target="_blank" rel="noopener"
               class="btn-ghost">LinkedIn</a>
           </div>
